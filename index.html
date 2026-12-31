@@ -69,14 +69,16 @@
     background:var(--soft);
     padding:22px 20px;
   }
-  .email p{margin:0 0 14px}
+  .email p{margin:0 0 14px;direction:ltr;text-align:left}
   .email p:last-child{margin-bottom:0}
+  .email h3{direction:ltr;text-align:left}
   .en{text-align:left}
   .script-row{display:grid;grid-template-columns:130px 1fr;gap:14px;align-items:start;margin:6px 0 22px}
-  .script-row .label{text-align:left;font-weight:700}
-  .script-row .ar p{margin:0 0 14px;text-align:right}
+  .script-row .label{direction:ltr;text-align:left;font-weight:700}
+  .script-row .ar{direction:rtl;text-align:right}
+  .script-row .ar p{margin:0 0 14px;direction:rtl;text-align:right}
   .script-row .cue{font-weight:700}
-  .email ul,.email ol{margin:0 0 14px;padding-left:22px;text-align:left}
+  .email ul,.email ol{margin:0 0 14px;padding-left:22px;direction:ltr;text-align:left}
   .email li{margin-bottom:10px}
   .tr{
     display:block;
@@ -87,7 +89,7 @@
     line-height:1.8;
     margin-top:5px;
   }
-  .sig{text-align:left}
+  .sig{text-align:left;direction:ltr}
   .email a{color:var(--accent-ink)}
 
   /* table */
