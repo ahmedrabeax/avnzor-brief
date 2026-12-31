@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تجربة Avnzor — كل التفاصيل</title>
+<style>
+  :root{
+    --ink:#111111;
+    --muted:#585858;
+    --line:#e2e2e2;
+    --soft:#f7f7f7;
+    --accent:#0fb5a6;
+    --accent-ink:#0a7a71;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:#fff;
+    color:var(--ink);
+    font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Kufi Arabic",Arial,sans-serif;
+    font-size:17px;
+    line-height:1.9;
+  }
+  .wrap{max-width:940px;margin:0 auto;padding:30px 20px 70px}
+  h1{
+    font-size:clamp(25px,4.6vw,36px);
+    line-height:1.35;
+    margin:0 0 6px;
+    letter-spacing:-.2px;
+  }
+  .sub{color:var(--muted);font-size:15px;margin:0 0 26px}
+
+  /* deadline */
+  .deadline{
+    border:2px solid var(--accent);
+    border-radius:16px;
+    padding:20px 20px 18px;
+    margin:0 0 34px;
+    background:#fff;
+  }
+  .deadline .big{
+    display:block;
+    font-size:clamp(21px,4.4vw,29px);
+    font-weight:800;
+    color:var(--accent-ink);
+    line-height:1.45;
+    margin:0 0 12px;
+  }
+  .deadline p{margin:0;font-size:clamp(14px,3.2vw,16px);line-height:1.85}
+  .deadline p + p{margin-top:4px}
+  .deadline .rule{height:1px;background:var(--line);margin:14px 0}
+
+  /* sections */
+  h2{
+    font-size:clamp(19px,3.6vw,23px);
+    margin:40px 0 14px;
+    padding-right:12px;
+    border-right:4px solid var(--accent);
+    line-height:1.4;
+  }
+  h3{font-size:17px;margin:22px 0 8px}
+
+  /* email card */
+  .email{
+    border:1px solid var(--line);
+    border-radius:14px;
+    background:var(--soft);
+    padding:22px 20px;
+  }
+  .email p{margin:0 0 14px}
+  .email p:last-child{margin-bottom:0}
+  .en{text-align:left}
+  .script-row{display:grid;grid-template-columns:130px 1fr;gap:14px;align-items:start;margin:6px 0 22px}
+  .script-row .label{text-align:left;font-weight:700}
+  .script-row .ar p{margin:0 0 14px;text-align:right}
+  .script-row .cue{font-weight:700}
+  .email ul,.email ol{margin:0 0 14px;padding-left:22px;text-align:left}
+  .email li{margin-bottom:10px}
+  .tr{
+    display:block;
+    direction:rtl;
+    text-align:right;
+    color:var(--muted);
+    font-size:15px;
+    line-height:1.8;
+    margin-top:5px;
+  }
+  .sig{text-align:left}
+  .email a{color:var(--accent-ink)}
+
+  /* table */
+  .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+  table{border-collapse:collapse;width:100%;min-width:660px;font-size:15px}
+  th,td{border-bottom:1px solid var(--line);padding:11px 10px;text-align:right;vertical-align:top}
+  thead th{
+    background:#fff;
+    border-bottom:2px solid var(--accent);
+    font-weight:800;
+    white-space:nowrap;
+  }
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:nth-child(even){background:#fbfbfb}
+  td.num{font-weight:800;white-space:nowrap;color:var(--accent-ink)}
+  td.time,td.dur{white-space:nowrap}
+  .fr{display:block}
+  .fr + .fr{margin-top:4px}
+  .fr b{font-weight:700}
+  .note{color:var(--muted);font-size:14px;margin:10px 0 0}
+
+  /* checklist */
+  ul.check{list-style:none;margin:0;padding:0}
+  ul.check li{
+    display:flex;
+    gap:10px;
+    align-items:flex-start;
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:12px 14px;
+    margin-bottom:10px;
+  }
+  ul.check input{
+    margin-top:7px;
+    width:18px;height:18px;
+    accent-color:var(--accent);
+    flex:0 0 auto;
+  }
+  ul.check label{cursor:pointer}
+
+  .source{
+    margin-top:44px;
+    padding-top:14px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:14px;
+  }
+
+  @media (max-width:620px){
+    body{font-size:16px}
+    .wrap{padding:22px 15px 56px}
+    .script-row{grid-template-columns:1fr;gap:4px}
+    .email{padding:18px 14px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>تجربة Avnzor — كل التفاصيل</h1>
+  <p class="sub">صفحة واحدة فيها الموعد ونص الإيميل والسكربت وجدول اللقطات وتشيك ليست التسليم.</p>
+
+  <div class="deadline">
+    <span class="big">التسليم 10:00 صباحًا الجمعة 1 يناير</span>
+    <div class="rule"></div>
+    <p>السعودية: من 11:00 ص الجمعة 31 ديسمبر إلى 11:00 ص الجمعة 1 يناير</p>
+    <p>القاهرة: من 10:00 ص الخميس 31 ديسمبر إلى 10:00 ص الجمعة 1 يناير</p>
+    <p>السعودية قبل القاهرة بساعة.</p>
+  </div>
+
+  <h2>نص الإيميل</h2>
+  <div class="email">
+    <p class="en">Hi Ahmed,</p>
+    <p class="en">Thank you for the quick reply. Here is your trial script.</p>
+    <p class="en">Your 24 hours: from Thursday, 31 December at 11:00 AM to Friday, 1 January at 11:00 AM, Saudi time.</p>
+    <p class="en">Topic: Vitamin C in winter: can it protect you from colds?<br>
+      Article: <a href="https://avnzor.com/ar/journal/vitamin-c-in-winter-can-it-protect-you-from-colds">https://avnzor.com/ar/journal/vitamin-c-in-winter-can-it-protect-you-from-colds</a></p>
+
+    <div class="script-row">
+      <div class="label">Script</div>
+      <div class="ar">
+        <p class="cue">الافتتاحية (0–5 ثوانٍ)</p>
+        <p>أول ما تحس بالزكام تاخذ فيتامين C؟ بس تدري إنه غالبًا ما يمنعه؟</p>
+        <p class="cue">(5–15 ثانية)</p>
+        <p>فيتامين C مهم لجسمك ومناعتك، وتقدر تحصل عليه من أكلك اليومي، مثل البرتقال والليمون.</p>
+        <p class="cue">(15–28 ثانية)</p>
+        <p>الدراسات تقول إن تناوله بانتظام ممكن يقصّر مدة الزكام شوي، لكنه ما يمنعه عند معظم الناس. وإذا بدأت تاخذه بعد ما تظهر الأعراض، ما فيه دليل ثابت إنه يفيد.</p>
+        <p class="cue">(28–42 ثانية)</p>
+        <p>عشان كذا، لا تعتقد إن الجرعة الأعلى تعني حماية أكبر. اهتم بأكلك، واستشر المختص قبل أي مكمل.<br>
+          وتذكر... فيتامين C يدعم صحتك، لكنه مو درع ضد الزكام!<br>
+          اقرأ المقال كامل في مجلة أڤنزور.</p>
+      </div>
+    </div>
+
+    <h3 class="en">What we need</h3>
+    <ul>
+      <li>Vertical 9:16 video, 1080 x 1920, 40 to 45 seconds.
+        <span class="tr">فيديو عمودي 9:16 بمقاس 1080×1920، مدته من 40 إلى 45 ثانية.</span></li>
+      <li>A natural Saudi voice, reading the script as written. Please do not add any health claims.
+        <span class="tr">صوت سعودي طبيعي يقرأ السكربت زي ما هو، ومن غير أي ادعاءات صحية زيادة.</span></li>
+      <li>A strong opening: written hook on screen and a new shot within the first 2 seconds.
+        <span class="tr">افتتاحية قوية: هوك مكتوب على الشاشة ولقطة جديدة في أول ثانيتين.</span></li>
+      <li>Saudi people and places, with the same character looking consistent in every scene.
+        <span class="tr">أشخاص وأماكن سعودية، ونفس الشخصية بشكل ثابت في كل مشهد.</span></li>
+      <li>At least one scene that shows what happens inside the body.
+        <span class="tr">مشهد واحد على الأقل يوضح اللي بيحصل جوه الجسم.</span></li>
+      <li>Large, clear Arabic captions that do not cover other text. Always write our name as أڤنزور.
+        <span class="tr">كابشن عربي كبير وواضح من غير ما يغطي أي نص تاني، والاسم دايمًا مكتوب «أڤنزور».</span></li>
+      <li>No logo or ending needed. Our editor will add them.
+        <span class="tr">مفيش لوجو ولا نهاية مطلوبة، محررهم هو اللي هيضيفها.</span></li>
+    </ul>
+
+    <h3 class="en">What to send</h3>
+    <ol>
+      <li>The finished video.
+        <span class="tr">الفيديو النهائي.</span></li>
+      <li>The separate scenes and the voice file, by link.
+        <span class="tr">المشاهد المنفصلة وملف الصوت، على لينك.</span></li>
+      <li>How many hours it took, and which AI tools you used for each step.
+        <span class="tr">عدد الساعات اللي خدتها، والأدوات الـ AI اللي استخدمتها في كل خطوة.</span></li>
+    </ol>
+
+    <p class="en">Filmora is fine for the trial, as our editor will work from your separate files.
+      <span class="tr">فيلمورا مقبولة في التجربة، لأن محررهم هيشتغل من ملفاتك المنفصلة.</span></p>
+
+    <p class="en">If anything is unclear, please ask before you start. Good luck, and we look forward to seeing it.</p>
+    <p class="en sig">Best regards,<br>Abdulrahman Aloufi<br>Project Content Manager, Avnzor</p>
+  </div>
+
+  <h2>جدول اللقطات</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>الوقت</th>
+          <th>المدة</th>
+          <th>فريم ١ وفريم ٢</th>
+          <th>الجملة</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num">٠١</td>
+          <td class="time">٠–٥ ث</td>
+          <td class="dur">٥ ث</td>
+          <td>
+            <span class="fr"><b>فريم ١:</b> كلوز أب على الوجه قبل العطسة، والهوك مكتوب على الشاشة.</span>
+            <span class="fr"><b>فريم ٢:</b> العطسة طلعت، الإيد على منديل، نفس الزاوية.</span>
+          </td>
+          <td>هوك مكتوب على الشاشة + لقطة جديدة في أول ثانيتين (عطسة)</td>
+        </tr>
+        <tr>
+          <td class="num">٠٢</td>
+          <td class="time">٥–٧ ث</td>
+          <td class="dur">٢ ث</td>
+          <td>
+            <span class="fr"><b>فريم ١:</b> قاعد في مجلس سعودي وبيتكلم للكاميرا.</span>
+            <span class="fr"><b>فريم ٢:</b> نفس اللقطة، راسه بيميل شوية وإيده بتتحرك.</span>
+          </td>
+          <td>المجلس، بيتكلم للكاميرا</td>
+        </tr>
+        <tr>
+          <td class="num">٠٣</td>
+          <td class="time">٧–١٠ ث</td>
+          <td class="dur">٣ ث</td>
+          <td>
+            <span class="fr"><b>فريم ١:</b> طبق برتقال وليمون على الطاولة في ضوء طبيعي.</span>
+            <span class="fr"><b>فريم ٢:</b> إيد بتقرب من الطبق وبتاخد برتقالة.</span>
+          </td>
+          <td>إدراجي: طبق البرتقال والليمون</td>
+        </tr>
+        <tr>
+          <td class="num">٠٤</td>
+          <td class="time">١٠–١٤ ث</td>
+          <td class="dur">٤ ث</td>
+          <td>
+            <span class="fr"><b>فريم ١:</b> مشهد جوه الجسم، جزيئات بتتحرك ناحية الخلايا.</span>
+            <span class="fr"><b>فريم ٢:</b> الجزيئات دخلت الخلية والخلايا بتضيء.</span>
+          </td>
+          <td>جوه الجسم: الجزيئات بتدخل الخلايا</td>
+        </tr>
+        <tr>
+          <td class="num">٠٥</td>
+          <td class="time">١٤–٢١ ث</td>
+          <td class="dur">٧ ث</td>
+          <td>
+            <span class="fr"><b>فريم ١:</b> بيمسك الموبايل وبيبص على الشاشة.</span>
+            <span class="fr"><b>فريم ٢:</b> رفع عينيه من الموبايل وبيفكر.</span>
+          </td>
+          <td>بيبص على الموبايل / بيفكر</td>
+        </tr>
+        <tr>
+          <td class="num">٠٦</td>
+          <td class="time">٢١–٢٨ ث</td>
+          <td class="dur">٧ ث</td>
+          <td>
+            <span class="fr"><b>فريم ١:</b> كلوز أب على الوجه، تعبير شك.</span>
+            <span class="fr"><b>فريم ٢:</b> نفس الوجه، بيهز راسه هزة خفيفة.</span>
+          </td>
+          <td>لقطة قريبة، تعبير «مش مقتنع»</td>
+        </tr>
+        <tr>
+          <td class="num">٠٧</td>
+          <td class="time">٢٨–٣٦ ث</td>
+          <td class="dur">٨ ث</td>
+          <td>
+            <span class="fr"><b>فريم ١:</b> علبة المكملات على الطاولة وإيده بتشاور عليها.</span>
+            <span class="fr"><b>فريم ٢:</b> الإيد بتلف ناحية العلبة في حركة «لأ».</span>
+          </td>
+          <td>بيشاور «لأ» ناحية علبة المكملات</td>
+        </tr>
+        <tr>
+          <td class="num">٠٨</td>
+          <td class="time">٣٦–٤٢ ث</td>
+          <td class="dur">٦ ث</td>
+          <td>
+            <span class="fr"><b>فريم ١:</b> واقف في فناء البيت في ضوء شمس.</span>
+            <span class="fr"><b>فريم ٢:</b> بيبتسم للكاميرا وبص على الفناء.</span>
+          </td>
+          <td>فناء البيت، ابتسامة ونهاية</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">فريم ١ وفريم ٢ اقتراح مني للتنفيذ، عدّلهم زي ما تحب.</p>
+
+  <h2>تشيك ليست التسليم</h2>
+  <ul class="check">
+    <li><input type="checkbox" id="c1"><label for="c1">فيديو عمودي 9:16 بمقاس 1080×1920، مدته 40–45 ثانية.</label></li>
+    <li><input type="checkbox" id="c2"><label for="c2">صوت سعودي طبيعي بيقرأ السكربت زي ما هو، من غير أي ادعاءات صحية زيادة.</label></li>
+    <li><input type="checkbox" id="c3"><label for="c3">هوك مكتوب على الشاشة ولقطة جديدة في أول ثانيتين.</label></li>
+    <li><input type="checkbox" id="c4"><label for="c4">نفس الشخصية بشكل ثابت في كل المشاهد، وأشخاص وأماكن سعودية.</label></li>
+    <li><input type="checkbox" id="c5"><label for="c5">مشهد واحد على الأقل جوه الجسم.</label></li>
+    <li><input type="checkbox" id="c6"><label for="c6">كابشن عربي كبير وواضح من غير ما يغطي أي نص، والاسم مكتوب «أڤنزور».</label></li>
+    <li><input type="checkbox" id="c7"><label for="c7">مفيش لوجو ولا نهاية في الفيديو، محررهم هيضيفهم.</label></li>
+    <li><input type="checkbox" id="c8"><label for="c8">التسليم قبل 10:00 ص الجمعة 1 يناير: الفيديو النهائي + المشاهد المنفصلة وملف الصوت على لينك + عدد الساعات والأدوات المستخدمة.</label></li>
+  </ul>
+
+  <p class="source">المصدر: إيميل عبدالرحمن العوفي 30 ديسمبر 2026 · تقسيم الجُمل على اللقطات اقتراح مني.</p>
+</div>
+
+<script>
+  (function () {
+    var KEY = 'avnzor-brief-check';
+    var boxes = document.querySelectorAll('ul.check input[type=checkbox]');
+    var saved = {};
+    try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { saved = {}; }
+    boxes.forEach(function (box, i) {
+      if (saved[i]) box.checked = true;
+      box.addEventListener('change', function () {
+        saved[i] = box.checked;
+        try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      });
+    });
+  })();
+</script>
+</body>
+</html>
